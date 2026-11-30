@@ -3,4 +3,5 @@ function init_config(){
 	global.paused = false;
 	global.canMove = true;
 	global.boss = "Boss 1";
+	global.currency = 0;
 }

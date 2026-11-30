@@ -34,6 +34,7 @@ function record_init_answer(_score){
 function record_answer(_score){
 	switch(_score) {
         case "accept":
+			tip_random_amount();
             _can_proceed = true;
         break;
 

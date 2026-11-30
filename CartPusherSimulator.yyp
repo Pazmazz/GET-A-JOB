@@ -141,6 +141,7 @@
     {"id":{"name":"scr_actions","path":"scripts/scr_actions/scr_actions.yy",},},
     {"id":{"name":"scr_boss","path":"scripts/scr_boss/scr_boss.yy",},},
     {"id":{"name":"scr_calculations","path":"scripts/scr_calculations/scr_calculations.yy",},},
+    {"id":{"name":"scr_currency","path":"scripts/scr_currency/scr_currency.yy",},},
     {"id":{"name":"scr_customer_questions","path":"scripts/scr_customer_questions/scr_customer_questions.yy",},},
     {"id":{"name":"scr_dialogue_loader","path":"scripts/scr_dialogue_loader/scr_dialogue_loader.yy",},},
     {"id":{"name":"scr_entity_spawning","path":"scripts/scr_entity_spawning/scr_entity_spawning.yy",},},

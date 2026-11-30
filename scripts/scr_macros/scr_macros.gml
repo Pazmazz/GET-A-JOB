@@ -37,5 +37,7 @@ function init_macros(){
 	#macro TEXT_FONT font_standard
 	#macro TEXT_COLOR c_white
 	#macro TEXT_SELECT_COLOR c_aqua
+	
+	#macro COIN_COLOR #EFBF04
 
 }
