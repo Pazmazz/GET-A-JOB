@@ -34,8 +34,7 @@ function record_init_answer(_score){
 			show_damage_number(_penalty, c_red, obj_player);
 			global.death_reason = "You ignored too many customers!";
 			log("[Game Master] Boss Anger Meter went up by +" + string(_penalty) + " becuase you ignored the customer");
-			instance_destroy(_cust_inst);
-			instance_destroy();
+			finish_customer_question();
         break;
     }
 }
@@ -57,8 +56,6 @@ function record_answer(_score){
 			show_damage_number(_penalty, c_red, obj_player);
 			global.death_reason = "Stupid employee, you made us look bad!";
 			log("[Game Master] Boss Anger Meter went up by +" + string(_penalty) + " becuase you answered the question wrong");
-			instance_destroy(_cust_inst);
-			instance_destroy();
         break;
     }
 	

@@ -9,9 +9,6 @@ global.paused = true;
 //depth = -999;
 
 // Player input
-confirm_key = vk_space;
-up_key = vk_up;
-down_key = vk_down;
 max_input_delay = 5; // Frames to ignore input
 input_delay = max_input_delay;
 
@@ -109,6 +106,7 @@ function next(){
 	if (current_action >= array_length(actions)){
 		
 		//add sprite invlovment later
+		global.paused = false;
 		
 		//check if proceed avalibe
 		if (instance_exists(obj_interview_controller)) {
@@ -125,7 +123,7 @@ function next(){
 		    }
 		}
 		
-		textbox_cleanup();
+		instance_destroy();
 	} 
 	
 	else {
@@ -138,11 +136,6 @@ function set_text(newText){
 	text = newText;
 	text_length = string_length(newText);
 	text_progress = 0;
-}
-
-function textbox_cleanup(){
-	global.paused = false;
-	instance_destroy();
 }
 
 setup = false;
