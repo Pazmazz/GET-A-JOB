@@ -1,16 +1,25 @@
+// Ensures only one question is asked at the same time
 if (instance_number(obj_customer_controller) > 1) instance_destroy();
 
-_init_question_started = false;
-_question_ended = false;
-_init_question = get_customer_init_question(_customer);
-_question = get_customer_question(_customer);
-_init_phase_active = true;
-_can_proceed = true;
+_init_question_started = false; // Tracks if the initial question has been asked
+_init_question = get_customer_init_question(_customer); // Gets the initial question to be asked
+_question = get_customer_question(_customer); // Gets the main question to be asked
+_question_ended = false; // // Tracks if the main question is done being asked
+_init_phase_active = true; // Tracks if the initial phase is active 
+_can_proceed = true; // Tracks if the phases can procreed or not
 
+/**
+ *Start the customer question by using the default initial question
+ */
 function start_question_asking(){
 	scr_start_dialogue(_init_question);
 }
 
+
+/**
+ * Record the score of the  answer to the initial question
+ * @param {String} _score The string of the score, either "hear" or "ignore"
+ */
 function record_init_answer(_score){
 	switch(_score) {
         case "hear": 
@@ -31,6 +40,10 @@ function record_init_answer(_score){
     }
 }
 
+/**
+ * Record the score of the  answer to the main question
+ * @param {String} _score The string of the score, either "accept" or "reject"
+ */
 function record_answer(_score){
 	switch(_score) {
         case "accept":
@@ -52,6 +65,9 @@ function record_answer(_score){
 	_question_ended = true;
 }
 
+/**
+ * Check progress to see if the player can proceed to the main question
+ */
 function check_progress(){
 	if (_can_proceed){
 		scr_start_dialogue(_question);
@@ -59,8 +75,12 @@ function check_progress(){
 	}
 }
 
+/**
+ * Clean up function for ending the customer dialogue
+ */
 function finish_customer_question() {
 	log("[Game Master] Dialogue ended");
+	global.canMove = true;
     instance_destroy(_cust_inst);
     instance_destroy();
 }

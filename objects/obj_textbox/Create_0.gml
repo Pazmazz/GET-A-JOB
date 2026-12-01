@@ -43,8 +43,8 @@ random_question_mode = false;
 random_question_index = 0;
 
 // Speaker
-speaker_x = camera_get_view_x(view_camera[0]) + 300; // Og value was 300
-speaker_y = camera_get_view_y(view_camera[0]) + 405; // Og value was 405
+speaker_x = camera_get_view_x(view_camera[0]) + 300;
+speaker_y = camera_get_view_y(view_camera[0]) + 405;
 
 speaker_width_tb = 275;
 speaker_height_tb = 50;
@@ -109,8 +109,6 @@ function next(){
 	if (current_action >= array_length(actions)){
 		
 		//add sprite invlovment later
-		global.paused = false;
-		global.canMove = true;
 		
 		//check if proceed avalibe
 		if (instance_exists(obj_interview_controller)) {
@@ -126,7 +124,8 @@ function next(){
 		        }
 		    }
 		}
-		instance_destroy();
+		
+		textbox_cleanup();
 	} 
 	
 	else {
@@ -139,6 +138,11 @@ function set_text(newText){
 	text = newText;
 	text_length = string_length(newText);
 	text_progress = 0;
+}
+
+function textbox_cleanup(){
+	global.paused = false;
+	instance_destroy();
 }
 
 setup = false;

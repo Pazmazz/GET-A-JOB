@@ -1,9 +1,17 @@
+/**
+* @desc Returns the distance the player is from a specific chunk
+* @param {real} orig_x X origin point of the chunk
+* @param {real} orig_y Y origin point of the chunk
+*/
 function get_player_dist_from_chunk(orig_x, orig_y){
 	if (!instance_exists(obj_player)) return -1;
 	
 	return point_distance(orig_x, orig_y, obj_player.x, obj_player.y);
 }
 
+/**
+ * Spawns one random customer inside the chunk
+ */
 function spawn_customer_in_chunk(){
 	var customer_table = [
 		obj_anxious_customer,

@@ -1,3 +1,4 @@
+/// @desc Initialize macros
 function init_macros(){
 	// Key Binds
 	#macro MOVE_UP keyboard_check(ord("W")
