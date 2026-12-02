@@ -1,0 +1,224 @@
+{
+    "init_ac" : [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "U-um, excuse me, I have a question...",
+            "options": [
+                {
+                    "content": "Hear them out.",
+                    "topic": "empty_ac",
+                    "sscore": "hear"
+                },
+                {
+                    "content": "Ignore.",
+                    "topic": "empty_ac",
+                    "sscore": "ignore"
+                }
+            ]
+        }
+    ],
+    
+    "ac_question_1": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        }, 
+
+        {
+            "type": "choice",
+            "content": "W-would you happen to know w-where the canned sodas are...?",
+            "options": [
+                {
+                    "content": "In the back aisle.",
+                    "topic": "q1_ac_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "In the store.",
+                    "topic": "q1_ac_answer_2",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "Under the sink.",
+                    "topic": "q1_ac_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q1_ac_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Oh- thank you!"
+        }
+    ],
+
+    "q1_ac_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Umm... ok... t-thank you!"
+        }
+    ],
+
+    "q1_ac_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Oh o-ok! (That doesn't sound quite right)"
+        }
+    ],
+
+    "ac_question_2": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        }, 
+
+        {
+            "type": "choice",
+            "content": "A-a-are you guys... h-hiring?",
+            "options": [
+                {
+                    "content": "After I'm fired, yes.",
+                    "topic": "q2_ac_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "Maybe so, maybe not.",
+                    "topic": "q2_ac_answer_2",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "Not if you can't form a full sentence.",
+                    "topic": "q2_ac_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q2_ac_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Oh ok... maybe don't do that though..."
+        }
+    ],
+
+    "q2_ac_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Oh ok... I'll ask the manager then..."
+        }
+    ],
+
+    "q2_ac_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "O-oh no! I'm s-s-sorry! (So scary...)"
+        }
+    ],
+
+    "ac_question_3": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        }, 
+
+        {
+            "type": "choice",
+            "content": "Ca-can I ask you a q-question...?",
+            "options": [
+                {
+                    "content": "Yes...?",
+                    "topic": "q3_ac_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "You just did.",
+                    "topic": "q3_ac_answer_2",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "Can you?",
+                    "topic": "q3_ac_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q3_ac_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "O-oh thank you! (Wait, I think I messed up this interaction somehow.)"
+        }
+    ],
+
+    "q3_ac_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "O-oh, I did, didn't I haha... (This is so embarrassing)"
+        }
+    ],
+
+    "q3_ac_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Anxious Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Oh? O-ok? (That doesn't sound quite right? Why am I still asking questions?)"
+        }
+    ],
+
+    "empty_ac": [
+
+    ]
+}

@@ -1,0 +1,224 @@
+{
+    "init_dc" : [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Hey you! Come over here!",
+            "options": [
+                {
+                    "content": "Hear them out.",
+                    "topic": "empty_dc",
+                    "sscore": "hear"
+                },
+                {
+                    "content": "Ignore.",
+                    "topic": "empty_dc",
+                    "sscore": "ignore"
+                }
+            ]
+        }
+    ],
+    
+    "dc_question_1": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Tell me where your bathrooms are!",
+            "options": [
+                {
+                    "content": "Beside the registers.",
+                    "topic": "q1_dc_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "In that guy's car.",
+                    "topic": "q1_dc_answer_2",
+                    "sscore": "reject"
+                },
+                {
+                    "content": "We don't have one.",
+                    "topic": "q1_dc_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q1_dc_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Hmph! That'll suffice."
+        }
+    ],
+
+    "q1_dc_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "...and just what does THAT mean? Are you genuinely that incompetent?"
+        }
+    ],
+
+    "q1_dc_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "...and just what does THAT mean? Are you genuinely that incompetent?"
+        }
+    ],
+
+    "dc_question_2": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "My five year old was running around here, have you seen him?",
+            "options": [
+                {
+                    "content": "No...?",
+                    "topic": "q2_dc_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "I sent him to catch-em-all!",
+                    "topic": "q2_dc_answer_2",
+                    "sscore": "reject"
+                },
+                {
+                    "content": "No!",
+                    "topic": "q2_dc_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q2_dc_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Hmph! That'll suffice."
+        }
+    ],
+
+    "q2_dc_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "...and just what does THAT mean? Are you genuinely that incompetent?"
+        }
+    ],
+
+    "q2_dc_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "...and just what does THAT mean? Are you genuinely that incompetent?"
+        }
+    ],
+
+    "dc_question_3": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Where is your manager? I need to speak to them!",
+            "options": [
+                {
+                    "content": "They're not here.",
+                    "topic": "q3_dc_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "They're on top of my screen.",
+                    "topic": "q3_dc_answer_2",
+                    "sscore": "reject"
+                },
+                {
+                    "content": "Nah, I'm cool.",
+                    "topic": "q3_dc_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q3_dc_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Hmph! That'll suffice."
+        }
+    ],
+
+    "q3_dc_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "...and just what does THAT mean? Are you genuinely that incompetent?"
+        }
+    ],
+
+    "q3_dc_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Direct Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "...and just what does THAT mean? Are you genuinely that incompetent?"
+        }
+    ],
+
+    "empty_dc": [
+
+    ]
+}

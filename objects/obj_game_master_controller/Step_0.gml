@@ -12,5 +12,8 @@ if (global.boss_anger >= 100){
 
 // If you get in all the carts before the timer runs out, you WIN!
 if (global.carts_returned >= global.total_carts && initialization_over){
+	global.currency += 5;
 	room_goto(rm_success);
 }
+
+//show_debug_message("Boss anger: " + string(global.boss_anger));

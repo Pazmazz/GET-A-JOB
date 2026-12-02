@@ -1,0 +1,227 @@
+{
+    "init_nc" : [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Excuse me! I have a question.",
+            "options": [
+                {
+                    "content": "Hear them out.",
+                    "topic": "empty_nc",
+                    "sscore": "hear"
+                },
+                {
+                    "content": "Ignore.",
+                    "topic": "empty_nc",
+                    "sscore": "ignore"
+                }
+            ]
+        }
+    ],
+    
+    "nc_question_1": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Does this store cash checks?",
+            "options": [
+                {
+                    "content": "Inside at the cash register.",
+                    "topic": "q1_nc_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "Give me the money.",
+                    "topic": "q1_nc_answer_2",
+                    "sscore": "reject"
+                },
+                {
+                    "content": "Wouldn't you like to know, cash boy?",
+                    "topic": "q1_nc_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q1_nc_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Ok, thank you very much."
+        }
+    ],
+
+    "q1_nc_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Wait what? That can't be right."
+        }
+    ],
+
+    
+    "q1_nc_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Wait what? Who do you think you are?"
+        }
+    ],
+
+    "nc_question_2": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Is the fresh produce here actually fresh?",
+            "options": [
+                {
+                    "content": "We grow them ourselves.",
+                    "topic": "q2_nc_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "Buy it and find out ;)",
+                    "topic": "q2_nc_answer_2",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "We reuse it.",
+                    "topic": "q2_nc_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q2_nc_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Ok, thank you very much."
+        }
+    ],
+
+    "q2_nc_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Ok, thank you very much... I guess."
+        }
+    ],
+
+    
+    "q2_nc_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Wait what? That can't be right."
+        }
+    ],
+
+    "nc_question_3": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "choice",
+            "content": "Where are the canned sodas?",
+            "options": [
+                {
+                    "content": "On the canned sodas aisle.",
+                    "topic": "q3_nc_answer_1",
+                    "sscore": "accept"
+                },
+                {
+                    "content": "On the canned canned sodas.",
+                    "topic": "q3_nc_answer_2",
+                    "sscore": "reject"
+                },
+                {
+                    "content": "I drank them all.",
+                    "topic": "q3_nc_answer_3",
+                    "sscore": "reject"
+                }
+            ]
+        }
+    ],
+
+    "q3_nc_answer_1": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Ok, thank you very much."
+        }
+    ],
+
+    "q3_nc_answer_2": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Canned sodas inside of canned sodas?"
+        }
+    ],
+
+    
+    "q3_nc_answer_3": [
+        {
+            "type": "speaker",
+            "name": "Normal Customer"
+        },
+
+        {
+            "type": "text",
+            "content": "Wait what? That can't be right."
+        }
+    ],
+
+    "empty_nc": [
+
+    ]
+}

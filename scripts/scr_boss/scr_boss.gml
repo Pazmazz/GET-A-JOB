@@ -1,3 +1,6 @@
+/**
+ * Initialize the boss anger meter to 0
+ */
 function init_boss_meter(){
 	global.boss_anger = 0;
 }

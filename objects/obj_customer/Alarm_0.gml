@@ -4,7 +4,7 @@ if (instance_exists(obj_player)){
 	var dist = point_distance(x, y, obj_player.x, obj_player.y);
 	
 	// If the player is in the detection range, chase them. If not, go into random wander mode
-	if (dist < detect_range){
+	if (dist < detect_range && !instance_exists(obj_customer_controller)){
 	    if (mp_grid_path(global.mp_grid, path_to_player, x, y, obj_player.x, obj_player.y, true)){
 	        path_start(path_to_player, walk_speed, path_action_stop, false);
 	    }

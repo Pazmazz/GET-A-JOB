@@ -1,3 +1,4 @@
+/// @desc Initialize macros
 function init_macros(){
 	// Key Binds
 	#macro MOVE_UP keyboard_check(ord("W")
@@ -37,5 +38,7 @@ function init_macros(){
 	#macro TEXT_FONT font_standard
 	#macro TEXT_COLOR c_white
 	#macro TEXT_SELECT_COLOR c_aqua
+	
+	#macro COIN_COLOR #EFBF04
 
 }

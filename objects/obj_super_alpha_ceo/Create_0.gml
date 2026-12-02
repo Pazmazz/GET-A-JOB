@@ -1,4 +1,4 @@
 event_inherited();
 
-walk_speed = 9;
+walk_speed = 20;
 detect_range = 384;
