@@ -1,3 +1,4 @@
+/// @desc Takes dialogue json files and moves it through json_reader
 function dialogue_loader(){
 	
 	global.topics = {};
@@ -6,9 +7,14 @@ function dialogue_loader(){
 	json_reader("dialogue/words.json");
 	json_reader("dialogue/b1g_questions.json");
 	json_reader("dialogue/b1s_questions.json");
+	json_reader("dialogue/b1_endings.json");
 
 }
 
+/**
+ * Reads Json file to be ran through GM code
+ * @param {string} _path File path of specific conversation
+ */
 function json_reader(_path){
 	// json import testing
 	

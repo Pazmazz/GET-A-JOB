@@ -60,6 +60,7 @@
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"b1_endings.json","CopyToMask":-1,"filePath":"datafiles/dialogue","name":"b1_endings.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"b1g_questions.json","CopyToMask":-1,"filePath":"datafiles/dialogue","name":"b1g_questions.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"b1s_questions.json","CopyToMask":-1,"filePath":"datafiles/dialogue","name":"b1s_questions.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"words.json","CopyToMask":-1,"filePath":"datafiles/dialogue","name":"words.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},

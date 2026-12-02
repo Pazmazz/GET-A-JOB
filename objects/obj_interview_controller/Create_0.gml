@@ -48,17 +48,17 @@ function calculate_ending() {
 
     // Check for good ending
     if (good_answers >= 4) {
-        _ending_topic = "good_ending";
+        _ending_topic = "b1_good_ending";
     }
 
     // Check for super failure ending
     else if (bad_answers >= 4) {
-        _ending_topic = "bad_ending";
+        _ending_topic = "b1_bad_ending";
     }
 
     // Otherwise, give the neutral/failure ending
     else {
-        _ending_topic = "neutral_ending";
+        _ending_topic = "b1_neutral_ending";
     }
 
     //show_debug_message("INTERVIEW COMPLETE");
@@ -94,4 +94,18 @@ function check_interview_progress() {
 		can_proceed = false;
 		show_debug_message(_final_all_questions);
 	}
+}
+
+function finish_interview() {
+
+    show_debug_message("INTERVIEW COMPLETE");
+
+    show_debug_message("Good: " + string(good_answers));
+    show_debug_message("Neutral: " + string(neutral_answers));
+    show_debug_message("Bad: " + string(bad_answers));
+	
+	global.canMove = true;
+    instance_destroy();
+	
+	// Move to Kart pushing soon WOOO
 }

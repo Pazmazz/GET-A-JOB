@@ -1,0 +1,20 @@
+
+{
+    "b1_good_ending": {
+        "speaker": "Laid-Back Boss",
+        "text": "Well, I have to say, I'm impressed. You seem like someone who could really fit in around here. Welcome aboard!",
+        "options": []
+    },
+
+    "b1_neutral_ending": {
+        "speaker": "Laid-Back Boss",
+        "text": "Well, I appreciate you taking the time to come in. Unfortunately, I don't think this is quite the right fit. Best of luck out there!",
+        "options": []
+    },
+
+    "b1_bad_ending": {
+        "speaker": "Laid-Back Boss",
+        "text": "Wow. Okay. I'm going to be honest with you. I think we're going to have to go in a different direction. Maybe try again somewhere else.",
+        "options": []
+    }
+}
