@@ -132,8 +132,8 @@
   ],
   "name":"rm_mapgen_test2",
   "parent":{
-    "name":"Debug Rooms",
-    "path":"folders/Rooms/Debug Rooms.yy",
+    "name":"Main",
+    "path":"folders/Rooms/Main.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
